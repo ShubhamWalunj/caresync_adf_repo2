@@ -410,7 +410,7 @@
 											{
 												"type": "Query",
 												"text": {
-													"value": "activity('Read Table details').outputupdate ctrl.watermark \nset watermark_value=SYSUTCDATETIME()\nwhere table_id=@{pipeline().parameters.table_id}",
+													"value": "update ctrl.watermark \nset watermark_value=SYSUTCDATETIME()\nwhere table_id=@{pipeline().parameters.table_id}",
 													"type": "Expression"
 												}
 											}
@@ -619,7 +619,7 @@
 					},
 					"adf_run_id": {
 						"type": "string",
-						"defaultValue": "a4"
+						"defaultValue": "a5"
 					}
 				},
 				"variables": {
